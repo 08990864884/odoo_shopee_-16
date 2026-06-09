@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_marketplace_account_manager,marketplace.account.manager,model_online_marketplace_account,online_marketplace_browser_connector.group_marketplace_connector_manager,1,1,1,1
+access_marketplace_sale_manager,marketplace.sale.manager,model_online_marketplace_sale,sales_team.group_sale_manager,1,0,0,0
+access_marketplace_sale_connector_manager,marketplace.sale.connector.manager,model_online_marketplace_sale,online_marketplace_browser_connector.group_marketplace_connector_manager,1,1,1,1
